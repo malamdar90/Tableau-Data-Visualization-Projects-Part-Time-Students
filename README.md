@@ -10,7 +10,7 @@
 
 **Programs:** FLEX MBA and Part-Time Masters
 
-**Projects:** Total of 29 Projects 
+**Projects:** Total of 47 Projects, including 18 from Fall 2025 
 
 **Format:** Online
 
@@ -21,6 +21,46 @@
 **Course Description:** This project-based course prepares students to make informed decisions based on data using descriptive-analytical techniques. Students will view examples from real-world business cases in which data visualization helps the decision makers to visualize, discover, and decode the hidden information from within the data, and to exploit such information for making educated decisions. We will use Tableau to import, clean, transform, analyze, visualize, and present data. As the course progresses, students will learn to work with Tableau features such as data connectors, data blending, data preparation, interactive dashboards, and calculations and functions. During the eight weeks of the course, students will collaborate with each other in small teams to analyze real-world datasets as well as design, build, and deliver interactive visualizations and dashboards.
 
 # Students Tableau Projects
+
+## Fall 2025
+
+[Auto Sales and Purchase Trends](https://public.tableau.com/views/AutoSalesPurchaseTrends/ConsumerPreferenceDashboard), [Part 2](https://public.tableau.com/views/AutoSalesPurchaseTrends/CarValueDashboard)
+
+[Cryptocurrency Market Analysis](https://public.tableau.com/views/CryptocurrencyMarketAnalysis_17663574516880/CryptocurrencyMarketAnalysisFundamentalsTrendsReturnsRiskProjection)
+
+[Food Insecurity Trends](https://public.tableau.com/views/FoodInsecurityTrends/HomeDashboard)
+
+[SNAP Participation Across the United States](https://public.tableau.com/views/SNAP_17661112535090/Story1)
+
+[Who Is Obese in the US, and Is It Fatal?](https://public.tableau.com/views/WhoisObeseintheUSandisitFatal/Story2)
+
+[Job Market Skills Intelligence](https://public.tableau.com/views/JobMarketSkillsIntelligenceDashboard/Dashboard1)
+
+[Finding Balance: How Social Media Use Affects Stress and Happiness](https://public.tableau.com/views/WebProject__JHU/FinalStory)
+
+[Beyond the Signal: Broadband Access and Economic Opportunity in Puerto Rico](https://public.tableau.com/views/BeyondtheSignal-BroadbandAccessandEconomicOpportunityinPuertoRico/BroadbandAccessOverview), [Part 2](https://public.tableau.com/views/BeyondtheSignal-BroadbandAccessandEconomicOpportunityinPuertoRico/EconomicContext)
+
+[Alcohol Market Insight](https://public.tableau.com/views/Alcohol_Market_Insight_Final/AlcoholMarketInsight)
+
+[TekFidelityIQ WiFi Dashboard](https://public.tableau.com/views/TekfidelityIQ_Telemetry_BevanJohn/SummaryDashboard)
+
+[COVID Impact on Top Oil Producers](https://public.tableau.com/views/Covidimpactontopoilproducers/OilProductionExplorerCOVIDImpact19902024)
+
+[Purchasing Trends at Car Dealerships](https://public.tableau.com/views/Team5_PurchasingTrendsatCarDealerships_FINAL/PurchasingTrends)
+
+[When Geography Predicts Outcomes: U.S. Hospital Readmission Rates](https://public.tableau.com/views/ReadmissionProject-FINAL/DASHBOARD-POSTERFINAL)
+
+[NFL Fantasy Points, 2014–2018](https://public.tableau.com/views/FinalProject-JDahlmeyer/TotalPoints2014-2018)
+
+[Exploring Alzheimer's Risk: The Role of Age, Gender, and Lifestyle Factors](https://public.tableau.com/views/ExploringAlzheimersRiskTheRoleofAgeGenderandLifestyleFactors/NEWDashboard2)
+
+[FIFA 19 Global Talent: Player Quality by Nationality](https://public.tableau.com/views/FIFA19PlayerTalentbyNaition/FifaGlobalTalent)
+
+[Global Climate Change Data](https://public.tableau.com/views/climate-data-1/Dashboard2)
+
+[South Korea's Fertility Rate Decline](https://public.tableau.com/views/FertilityrateinSouthKorea/STORY)
+
+## Summer 2025, Summer 2024 & Summer 2023
 
 [Divided by Access: Exploring Inequities in Healthcare Availability](https://public.tableau.com/app/profile/matthew.bodon/viz/DividedbyAccessExploringInequitiesinHealthcareAvailability/DividedbyAccessExploringInequitiesinHealthcareAvailability?publish=yes)
 
