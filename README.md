@@ -1,26 +1,33 @@
-# About the BU.520.650 Data Visualization Course - Online Version
+# BU.520.650 Data Visualization: Online
 
 **School:** Johns Hopkins Carey Business School
 
+**Location:** Online
+
 **Instructor:** [Dr. Mohammad Ali Alamdar Yazdi](https://carey.jhu.edu/faculty/faculty-directory/mohammad-ali-alamdar-yazdi-phd) (yazdi@jhu.edu)
 
-**Students:** 
-- Summer 2025, Summer 2024, Summer 2023
-- Total of 119 Master Students
-
-**Programs:** FLEX MBA and Part-Time Masters
-
-**Projects:** Total of 91 Projects, including 44 from Summer 2026 and 18 from Fall 2025 
+**Students:** Flex MBA and part-time master's students
 
 **Format:** Online
 
-**Duration:** 8 Weeks
+**Duration:** 8 weeks
 
-**Units:** 2 Credits
+**Units:** 2 credits
 
 **Course Description:** This project-based course prepares students to make informed decisions based on data using descriptive-analytical techniques. Students will view examples from real-world business cases in which data visualization helps the decision makers to visualize, discover, and decode the hidden information from within the data, and to exploit such information for making educated decisions. We will use Tableau to import, clean, transform, analyze, visualize, and present data. As the course progresses, students will learn to work with Tableau features such as data connectors, data blending, data preparation, interactive dashboards, and calculations and functions. During the eight weeks of the course, students will collaborate with each other in small teams to analyze real-world datasets as well as design, build, and deliver interactive visualizations and dashboards.
 
-# Students Tableau Projects
+## Students and Projects by Semester
+
+| Semester | Students | Projects listed |
+|---|---:|---:|
+| Summer 2026 | 76 | 44 |
+| Fall 2025 | 28 | 18 |
+| Summer 2025 | 38 | 15 |
+| Summer 2024 | 64 | 10 |
+| Summer 2023 | 36 | 4 |
+| **Total** | **242** | **91** |
+
+# Student Tableau Projects
 
 ## Summer 2026
 
@@ -150,7 +157,7 @@
 
 [South Korea's Fertility Rate Decline](https://public.tableau.com/views/FertilityrateinSouthKorea/STORY)
 
-## Summer 2025, Summer 2024 & Summer 2023
+## Summer 2025
 
 [Divided by Access: Exploring Inequities in Healthcare Availability](https://public.tableau.com/app/profile/matthew.bodon/viz/DividedbyAccessExploringInequitiesinHealthcareAvailability/DividedbyAccessExploringInequitiesinHealthcareAvailability?publish=yes)
 
@@ -182,17 +189,13 @@
 
 [Climate Change and Natural Disasters Dashboard](https://public.tableau.com/app/profile/yusuf.sharaby/viz/DataVisualization-WebApplicationProjectYS/ClimateChangeandNaturalDisastersDashboard?publish=yes)
 
+## Summer 2024
+
 [Best songs on Spotify](https://public.tableau.com/app/profile/cezarina.scales5399/viz/SpotifyTopSongs-Team66Final/Story1?publish=yes)
 
 [Kickstarter Projects](https://public.tableau.com/app/profile/gabby.trinh/viz/DataVisualizationProject-Team61-KickstarterFinalStory-BH/KickstarterStory#1)
 
-[U.S. Airbnb Open Data & Hotel Booking](https://public.tableau.com/app/profile/alexandra.baldwin/viz/AirBnBPototype6/AirBnBStory?publish=yes)
-
-[EV Population Data](https://public.tableau.com/views/Team50_ElectiricVehiclePopulationData_Final_22JUL2023/WashingtonStateEVTrendAnalyticsDashboard?:language=en-US&:display_count=n&:origin=viz_share_link)
-
 [Diabetes Health Indicators](https://public.tableau.com/views/BU_520_650_41_SU4GroupProjectFinal/HealthyLivingLeadstoHealthyLife?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-[Health and Air Quality](https://public.tableau.com/views/AQNYC_Master-FinalRev2/NYCAirQualityStory?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
 
 [College Tuition, Diversity, and Pay](https://public.tableau.com/app/profile/nancy.wang3826/viz/CombinedTableauFile-CBNWJKMHAN/EmpoweringStudentstoMakeBetterCollegeDecisions)
 
@@ -207,6 +210,14 @@
 [Global Cost of Living](https://public.tableau.com/app/profile/michelle.zhao1454/viz/CostofLivingTeam67/GlobalCostofLivingDashboard?publish=yes)
 
 [Causes of Death Globally](https://public.tableau.com/app/profile/rubayet.hossain/viz/maternal_mortality_23july1/Story1)
+
+## Summer 2023
+
+[U.S. Airbnb Open Data & Hotel Booking](https://public.tableau.com/app/profile/alexandra.baldwin/viz/AirBnBPototype6/AirBnBStory?publish=yes)
+
+[EV Population Data](https://public.tableau.com/views/Team50_ElectiricVehiclePopulationData_Final_22JUL2023/WashingtonStateEVTrendAnalyticsDashboard?:language=en-US&:display_count=n&:origin=viz_share_link)
+
+[Health and Air Quality](https://public.tableau.com/views/AQNYC_Master-FinalRev2/NYCAirQualityStory?:language=en-US&publish=yes&:display_count=n&:origin=viz_share_link)
 
 [IMDB Data](https://public.tableau.com/views/FinalPresentation_Group47/Dash_Final?:language=en-US&:display_count=n&:origin=viz_share_link)
 
