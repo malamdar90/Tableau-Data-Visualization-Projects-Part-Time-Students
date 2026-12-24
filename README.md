@@ -10,7 +10,7 @@
 
 **Programs:** FLEX MBA and Part-Time Masters
 
-**Projects:** Total of 47 Projects, including 18 from Fall 2025 
+**Projects:** Total of 91 Projects, including 44 from Summer 2026 and 18 from Fall 2025 
 
 **Format:** Online
 
@@ -21,6 +21,96 @@
 **Course Description:** This project-based course prepares students to make informed decisions based on data using descriptive-analytical techniques. Students will view examples from real-world business cases in which data visualization helps the decision makers to visualize, discover, and decode the hidden information from within the data, and to exploit such information for making educated decisions. We will use Tableau to import, clean, transform, analyze, visualize, and present data. As the course progresses, students will learn to work with Tableau features such as data connectors, data blending, data preparation, interactive dashboards, and calculations and functions. During the eight weeks of the course, students will collaborate with each other in small teams to analyze real-world datasets as well as design, build, and deliver interactive visualizations and dashboards.
 
 # Students Tableau Projects
+
+## Summer 2026
+
+[Global Data Center and AI Water and Electricity Usage](https://public.tableau.com/views/GlobalDataCenterandAIWater-ElectricityUsage/DataCenterWaterandPowerUsage)
+
+[Peak Conditions: What Does a Lift Ticket Get You?](https://public.tableau.com/views/PeakConditions/Dashboard1)
+
+[Pathway to San Francisco Homeownership](https://public.tableau.com/views/PathwaytoSFHomebuying/PathwaytoSF)
+
+[Unequal Beginnings: Racial Disparities in Gestational Age and Birth Weight](https://public.tableau.com/views/TooSoonTooSmall-BirthOutcomesDashboard/Dashboard1)
+
+[Tracking Student Academic Progress with AI: Does It Help or Hurt?](https://public.tableau.com/views/Finalproject_17844915727120/FInalDashboard)
+
+[Burnout in Tech: Risk Factors and Support Gaps](https://public.tableau.com/shared/G7Q7GPXKG)
+
+[Global Islamic Pilgrimage](https://public.tableau.com/views/IslamicPilgrimageTableau/IslamicPilgrimageOverview)
+
+[Mail-In Voting in the 2020 U.S. Election](https://public.tableau.com/shared/RXKT553YW)
+
+[Europe's Big Five: Player Performance in the 2025–2026 Season](https://public.tableau.com/views/EuropesBigFiveAPlayerPerformanceDashboardforthe2025-2026FootballSeasonbyPaulCasey/Story1)
+
+[What Drives U.S. Elementary School Performance?](https://public.tableau.com/views/WhatdrivesUSelementaryschoolperformance-AthenaSun/Home)
+
+[Understanding California Wildfires, 2015–2025](https://public.tableau.com/views/UnderstandingCaliforniaWildfires_17843406802700/Dashboard)
+
+[The Geography of Fraud: Where Americans Lose Money to Scams, 2020–2024](https://public.tableau.com/views/M8-TheGeographyofFraudWhereAmericansLoseMoneytoScams2020-2024/Dashboard3)
+
+[Targeting the Backbone: Cyber Attacks on Critical Infrastructure](https://public.tableau.com/views/OTCyberDashboard/Home)
+
+[Global Trial Intelligence Map: Where Clinical Trials Happen](https://public.tableau.com/views/ClinicalTrialPrevalence_DV_Group3_FinalProject_DMEOLA/FinalStory)
+
+[AI Job Market Insights](https://public.tableau.com/views/AIJobMarketInsights2026/DashboardAIJobMarketInsights)
+
+[Finding NFL Draft Value](https://public.tableau.com/views/FindingNFLDraftValue_FINAL/FindingNFLDraftValueADataVisualizationStudy)
+
+[Beyond the Finish Line: IRONMAN 70.3 Results, 2004–2020](https://public.tableau.com/views/IRONMAN70_3Analysis/70_3FinalDashbaord)
+
+[Online Learning and the Future of Work](https://public.tableau.com/views/TableauFinalProjectv2_17835571251300/OnlineLearningandtheFutureofWork)
+
+[Health Care Disparities in Pediatric Lung Surgery](https://public.tableau.com/shared/DGMZ447F7)
+
+[Gender Disparities in Alcohol and Substance-Related Deaths](https://public.tableau.com/views/Team6-Module8WebApplicationProjectSubmission/Dashboard3)
+
+[What Makes a Restaurant Worth It?](https://public.tableau.com/views/WhatMakesaRestaurantWorthIt/Dashboard1)
+
+[Shark Attacks: Myths, Truths, Trends](https://public.tableau.com/views/SharkAttacksMythsTruthsTrends_17842165530490/SharkAttackStory)
+
+[Airline Experience Insights](https://public.tableau.com/shared/8247YC8WS)
+
+[U.S. Housing Market](https://public.tableau.com/views/FinalprojectWoodward_508/MasterDashboard)
+
+[Why Passwords Alone Are Not Enough](https://public.tableau.com/views/FinalProject_17814442852700/Story1)
+
+[Predicting FIFA World Cup Success](https://public.tableau.com/views/FinalFIFADashboards/Overview)
+
+[Urban Air Quality Trends Across U.S. Cities](https://public.tableau.com/views/VisualizingUrbanAirQualityTrendsAcrossU_S_Cities/Dashboard)
+
+[What Influences Emergency Department Triage?](https://public.tableau.com/views/EmergencyDepartmentDashboard_17845181398790/MainDashboard)
+
+[California Homelessness Spending, 2018–2024](https://public.tableau.com/views/CaliforniaHomlessnessSpending2018-2024/MAIN)
+
+[Betting Nation: The Rise of Sports Betting in America](https://public.tableau.com/views/BettingNation/Growth)
+
+[A Look at International Football and the World Cup](https://public.tableau.com/views/AlookatInternationalFootball/DBHome)
+
+[Reframing AI Job Vulnerability](https://public.tableau.com/views/Project_17844134412150/ReframingAIJobVulnerability)
+
+[California Hospital Revenue Cycle](https://public.tableau.com/views/CARevenueCycleDashboard_17844902316370/CARevenueCycleDashboard)
+
+[The Mood Economy: How Music Reflects Emotion and Economy](https://public.tableau.com/views/FinalProject_17844241903030/00TheMoodEconomy)
+
+[A Century of the World Cup, 1930–2026](https://public.tableau.com/views/ACenturyoftheWorldCup19302026_17843861268850/Dashboard-Power)
+
+[Do Rising Obesity Rates Predict Mortality Years Later?](https://public.tableau.com/views/DatabaseonHealthcareSpendingObesityInterventions/Dual-AxisObesity-MortalityTimeSeries)
+
+[NYC Real Estate: The Price Is Not Right](https://public.tableau.com/views/Final-Liu/Story1)
+
+[The Grocery Gap: Food Access Across the United States](https://public.tableau.com/views/DataVisualizationFinalProject_17844243217340/TheNationalPicture)
+
+[A Bird's Eye View: The Baltimore Orioles and MLB, 1980–2025](https://public.tableau.com/views/FinalProject-OriolesDashboard/BaseballProjectStory-FINAL)
+
+[Data-Driven Defense: Public Health Surveillance and Outbreaks](https://public.tableau.com/views/PublicHeathSurveillancebyShweKhinOoandRakelTryggvadotir/Dashboard1)
+
+[Keys to Success in School](https://public.tableau.com/views/Project_17843629076110/Story)
+
+[The Streaming Wars: What Makes People Watch?](https://public.tableau.com/views/DataViz-TeamProject_17842564276830/FinalDB)
+
+[Brewed for Success: Coffee Shop Sales Analytics](https://public.tableau.com/views/IndependentCoffeeShopSalesandAnalyticsDashboard/Dashboard1)
+
+[Shot Tracer: A Round at PB Dye](https://public.tableau.com/views/ShotTracerARoundatPBDye/Dashboard1)
 
 ## Fall 2025
 
