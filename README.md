@@ -20,14 +20,69 @@
 
 | Semester | Students | Projects listed |
 |---|---:|---:|
+| Fall 2026 | 39 | 26 |
 | Summer 2026 | 76 | 44 |
 | Fall 2025 | 28 | 18 |
 | Summer 2025 | 38 | 15 |
 | Summer 2024 | 64 | 10 |
 | Summer 2023 | 36 | 4 |
-| **Total** | **242** | **91** |
+| **Total** | **281** | **117** |
 
 # Student Tableau Projects
+
+## Fall 2026
+
+[Understanding the U.S. Salary Landscape, 2026](https://public.tableau.com/views/USSalary_17964860799710/Story1)
+
+[Priced Out of Philadelphia? Income and Housing Affordability, 2015–2024](https://public.tableau.com/shared/H8H79M63W)
+
+[Smart Financial Intelligence: The Financial Health of U.S. Families](https://public.tableau.com/views/SmartFinancialIntelligenceDashboardFinal/01-NationalFinancialOverview2)
+
+[Lightning in a Bottle: 77 Years of American Hits](https://public.tableau.com/views/LightninginaBottle-SignatureVersion/Home)
+
+[Bouquay: Material and Merchandising Intelligence for a Jewelry Store](https://public.tableau.com/views/Bouquay/BouquayDashboard)
+
+[Does Patient Experience Matter? Exploring Hospital Readmissions](https://public.tableau.com/views/DoesPatientExperienceMatter/Dashboard1)
+
+[The Evolution of LEGO, 1949–2023](https://public.tableau.com/views/SMunasinghe_WebApplicationProject-TheEvolutionofLEGO/TheEvolutionofLEGO)
+
+[When Should AI Ask for Human Review?](https://public.tableau.com/views/M8ReceiptReview/WhenShouldAIAskforHumanReview)
+
+[If a Heart Stops in the Woods: Cardiac Arrest Outcomes by Urbanicity](https://public.tableau.com/views/TRoseraEMSDatavizProjectFallII2026-Final/Story1)
+
+[Metrics That Matter: Usage vs. Efficiency in Fantasy Football Scoring](https://public.tableau.com/views/MetricsthatMatter-Usagevs_EfficiencyinFantasyFootballScoringSamRudow/Story1)
+
+[The American Dining Experience](https://public.tableau.com/views/AmericanDiningExperiencev3_2FINALTableau/Home)
+
+[Rewriting the Record Book: How the Negro Leagues Changed Baseball's All-Time Lists](https://public.tableau.com/views/negro_leagues_mlb_record_v4/Beforeandafter)
+
+[Anime Evolution: How Anime Grew, 1917–2025](https://public.tableau.com/views/AnimeEvolutionHowAnimeGrew1917to2025/TheBigBanghowfasthasanimegrown)
+
+[How Much Electricity Will AI Need? Data Center Demand to 2030](https://public.tableau.com/views/AI-Energy-v4/Globaloutlook)
+
+[Funding, Fans and Finishes: An F1 Team Dashboard](https://public.tableau.com/views/F1DashboardPaquian/FundingPopularityandPerformance2015-2022)
+
+[Real Estate Yield: A U.S. Market Screener](https://public.tableau.com/views/FinalProject-RealEstateYield/MarketScreener)
+
+[When Should You Fly? U.S. Flight Delays, 2019–2023](https://public.tableau.com/views/MarkSalernoFinalProject_LIVE/WhentoFly)
+
+[Real Estate and Housing Market Trends Tracker](https://public.tableau.com/views/RealEstateHousingMarketTrendsTracker-Team3/RQ1PaymentsPage)
+
+[The Beauty Edit: Product Trends and a Personal Wishlist](https://public.tableau.com/views/FinalProjectWorksheet/01-BeautyInsights)
+
+[World Cup 2026: Beyond the Scoreline](https://public.tableau.com/shared/XSJ7XMS7W)
+
+[Checked Out Before Checking In: Which Hotel Bookings Get Canceled?](https://public.tableau.com/views/Checkininbeforecheckingout/Cover)
+
+[Investment Portfolio Performance, Valuation, and Risk](https://public.tableau.com/views/Portfoliodashboard_17984037233850/1Overview)
+
+[Is San Diego Becoming Safer? Crime Trends, 2020–2025](https://public.tableau.com/views/Team7_Chloe_Historical_Crime_Trends/Story1)
+
+[Global Life Expectancy: Trends and Geographic Disparities](https://public.tableau.com/views/JHULifeExpectancyDashboard/Dashboard1)
+
+[From Viral Buzz to Real-World Adoption: Top 10 Food Trends](https://public.tableau.com/views/Top10TrendingFoods-FromViralBuzztoRealworldAdoption/01-Overview)
+
+[Pet Food Safety Essentials](https://public.tableau.com/shared/QRP6KDQHZ)
 
 ## Summer 2026
 
