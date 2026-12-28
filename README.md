@@ -20,13 +20,13 @@
 
 | Semester | Students | Projects listed |
 |---|---:|---:|
-| Fall 2026 | 39 | 26 |
+| Fall 2026 | 39 | 27 |
 | Summer 2026 | 76 | 44 |
 | Fall 2025 | 28 | 18 |
 | Summer 2025 | 38 | 15 |
 | Summer 2024 | 64 | 10 |
 | Summer 2023 | 36 | 4 |
-| **Total** | **281** | **117** |
+| **Total** | **281** | **118** |
 
 # Student Tableau Projects
 
@@ -83,6 +83,8 @@
 [From Viral Buzz to Real-World Adoption: Top 10 Food Trends](https://public.tableau.com/views/Top10TrendingFoods-FromViralBuzztoRealworldAdoption/01-Overview)
 
 [Pet Food Safety Essentials](https://public.tableau.com/shared/QRP6KDQHZ)
+
+[Moving Abroad: Language, Happiness, and Wealth](https://public.tableau.com/views/SpohnFinalProject/Story1)
 
 ## Summer 2026
 
